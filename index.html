@@ -136,9 +136,14 @@ html{scroll-behavior:smooth} body{margin:0;background:#070807}
 a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:hover .go,#mq-film:active .go{background:#D64F47;color:#F3E7CC;animation:brilloRojo 1.2s ease-in-out infinite} @keyframes brilloRojo{0%,100%{box-shadow:0 0 0 0 rgba(214,79,71,.0),0 0 6px rgba(214,79,71,.5)}50%{box-shadow:0 0 0 4px rgba(214,79,71,.25),0 0 18px rgba(214,79,71,.9)}} @media (prefers-reduced-motion:reduce){#mq-film:hover .go{animation:none;box-shadow:0 0 12px rgba(214,79,71,.8)}} #mq-map:active .go,#mq-film:active .go{background:#D64F47} #mq-cal:active .go{background:#4DA197;color:#050505}
 .go{display:inline-block;margin-top:12px;font-weight:800;font-size:12px;letter-spacing:.14em;color:#F3E7CC;background:#141414;border-radius:99px;padding:6px 12px 5px}
 .pills{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:46px}
-.tix{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:44px;text-align:center}
-.tixb{display:inline-flex;align-items:center;gap:14px;background:#4DA197;color:#050505;border:4px solid #050505;border-radius:16px;padding:14px 28px 12px;box-shadow:7px 7px 0 #050505;cursor:not-allowed}
-.tixb .bb{font-size:clamp(28px,3.4vw,38px);line-height:1}
+.tix{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:56px;text-align:center;scroll-margin-top:120px}
+.tixb{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 18px;background:#4DA197;color:#050505;border:5px solid #050505;border-radius:20px;padding:22px 44px 18px;box-shadow:10px 10px 0 #050505;cursor:not-allowed;transform:rotate(-1deg)}
+.tixb .bb{font-size:clamp(40px,6vw,68px);line-height:1}
+.tixb em{font-size:14px!important}
+.news{margin:0;font-size:clamp(17px,2vw,20px)} .iglink{display:inline-flex;align-items:center;gap:7px;color:#B8EEED;font-weight:700;white-space:nowrap;vertical-align:middle} .ig{width:1.3em;height:1.3em;flex:none;border-radius:28%} .pill .ig{width:1.15em;height:1.15em}
+.mcp-tix{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;transition:opacity .25s,transform .25s} .mcp-tix.off{opacity:0;pointer-events:none;transform:translate(-50%,30px)}
+.mcp-tix a{display:inline-flex;white-space:nowrap;padding:13px 30px 10px;text-decoration:none;font-size:clamp(22px,2.6vw,28px);letter-spacing:.08em;line-height:1;color:#F3E7CC;background:#D64F47;border:4px solid #050505;border-radius:16px;box-shadow:6px 6px 0 #050505}
+.m footer{padding-bottom:110px!important}
 .tixb em{font-style:normal;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:#050505;color:#B8EEED;border-radius:99px;padding:5px 10px}
 /* película */
 .film{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
@@ -148,6 +153,8 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
 .fact{font-family:'Bebas Neue',Impact,sans-serif;font-size:24px;letter-spacing:.08em;color:#050505;background:#F3E7CC;padding:5px 14px 2px;border-radius:8px;box-shadow:4px 4px 0 #050505}
 .nic{font-size:clamp(26px,3vw,36px);line-height:1.15;color:#F3E7CC;margin:30px 0 0;max-width:620px;transform:rotate(-1.5deg)}
+.press{display:grid;gap:18px} .q{margin:0;background:#F3E7CC;color:#141414;border:4px solid #050505;border-radius:16px;padding:16px 22px 14px;box-shadow:6px 6px 0 #050505;text-align:center} .q:nth-child(1){transform:rotate(-1deg)} .q:nth-child(2){transform:rotate(.8deg)} .q:nth-child(3){transform:rotate(-.6deg)}
+.q .st{display:block;color:#D64F47;font-size:22px;letter-spacing:.18em;line-height:1} .q p{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(24px,2.6vw,30px);letter-spacing:.03em;line-height:1.08;margin:8px 0 6px;text-transform:uppercase} .q cite{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:15px;letter-spacing:.06em;color:#4DA197}
 .jokes{list-style:none;margin:0;padding:0}
 .jokes li{display:flex;gap:14px;font-size:clamp(18px,2vw,21px);line-height:1.5;margin-bottom:14px}
 .jokes li:before{content:"✦";color:#4DA197;flex:none}
@@ -194,7 +201,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
  /* botón fijo de entradas: late como una bombilla y se pone rojo */
  .mcp-tix a{transition:transform .2s ease,background .2s,color .2s}
- .mcp-tix a:hover{background:#D64F47!important;color:#F3E7CC!important;animation:latido .7s ease-in-out infinite}
+ .mcp-tix a:hover{background:#4DA197!important;color:#050505!important;animation:latido .7s ease-in-out infinite}
  @keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.08) rotate(-2deg)}}
  /* entrada de la cabecera: se endereza y se levanta, como cuando coges el ticket */
  .cta{transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .25s}
@@ -227,8 +234,8 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 </helmet>
 <div class="m" data-canvas-width="1360" data-canvas-height="3400" data-document-role="page" data-label="Landing">
 <div class="bg" aria-hidden="true"></div>
-<nav class="mcp-tix" aria-label="Accesos rápidos" style="position:fixed; top:14px; right:14px; z-index:50">
-<a href="#proxima-sesion" class="bb" style="display:inline-flex; padding:9px 16px 7px; text-decoration:none; font-size:18px; letter-spacing:.08em; line-height:1; color:#050505; background:#F3E7CC; border:3px solid #050505; border-radius:12px; box-shadow:4px 4px 0 #050505">Entradas · 11 dic</a>
+<nav class="mcp-tix" aria-label="Accesos rápidos">
+<a href="#entradas" class="bb">Entradas · Viernes 11 dic</a>
 </nav>
 
 <header class="hero">
@@ -246,16 +253,16 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 
 <section id="proxima-sesion" class="sec" style="scroll-margin-top:70px">
 <div class="wrap" style="text-align:center">
-<h2 class="bw h2" style="color:#F3E7CC;max-width:980px;margin:0 auto">DOS MICRÓFONOS, UNA PELÍCULA Y CERO VERGÜENZA</h2>
+<h2 class="bw h2" style="color:#F3E7CC;max-width:980px;margin:0 auto">DOS MICRÓFONOS, UNA PELÍCULA Y MUY POCA VERGÜENZA</h2>
 <div class="mqs">
- <a class="mq" id="mq-film" href="https://www.filmaffinity.com/es/film370368.html" target="_blank" rel="noopener" aria-label="Comenta antes de tiempo: Los Otros en FilmAffinity"><span class="mql sh">la película</span><div class="mqi"><div class="mqv" style="color:#D64F47">LOS OTROS</div><div class="mqs2">ALEJANDRO AMENÁBAR · 2001</div><span class="go go-film">COMENTA ANTES DE TIEMPO →</span></div></a>
+ <a class="mq" id="mq-film" href="https://www.filmaffinity.com/es/film370368.html" target="_blank" rel="noopener" aria-label="Información adicional: Los Otros en FilmAffinity"><span class="mql sh">la película</span><div class="mqi"><div class="mqv" style="color:#D64F47">LOS OTROS</div><div class="mqs2">ALEJANDRO AMENÁBAR · 2001</div><span class="go go-film">INFORMACIÓN ADICIONAL →</span></div></a>
  <a class="mq" id="mq-cal" href="/los-otros.ics" download="mesa-camilla-parker-los-otros.ics" aria-label="Añadir al calendario: viernes 11 de diciembre de 2026, de 21:00 a 23:30"><span class="mql sh">cuándo</span><div class="mqi"><div class="mqv dt" style="color:#4DA197">VIERNES 11 DIC</div><div class="mqs2">21:00 H</div><span class="go">AÑADIR AL CALENDARIO →</span></div></a>
  <a class="mq" id="mq-map" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+Comercial+Nervi%C3%B3n+Plaza%2C+Calle+Luis+de+Morales%2C+s%2Fn%2C+41005+Sevilla" target="_blank" rel="noopener" aria-label="Cómo llegar: Centro Comercial Nervión Plaza, Calle Luis de Morales s/n, Sevilla"><span class="mql sh">dónde</span><div class="mqi"><div class="mqv" style="color:#D64F47;font-size:clamp(26px,3vw,36px)">MK2 CINES<br>NERVIÓN PLAZA</div><div class="mqs2">SEVILLA</div><span class="go">CÓMO LLEGAR →</span></div></a>
 </div>
 <div class="pills"><span class="pill" style="background:#D64F47">330 butacas</span><span class="pill" style="background:#4DA197">unas 2 h 30 min de show</span><span class="pill" style="background:#141414">invitado sorpresa</span></div>
-<div class="tix">
+<div class="tix" id="entradas">
  <span class="tixb" role="button" aria-disabled="true"><span class="bb">COMPRAR ENTRADAS</span><em>Muy pronto</em></span>
- <p style="margin:0;font-size:17px">Las entradas salen muy pronto. Síguenos en <a href="https://www.instagram.com/mesacamilla.parker/" target="_blank" rel="noopener" style="color:#B8EEED;font-weight:700">@mesacamilla.parker</a> para no quedarte sin butaca.</p>
+ <p class="news">No te pierdas todas las novedades en <a class="iglink" href="https://www.instagram.com/mesacamilla.parker/" target="_blank" rel="noopener"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igG" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igG)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.1" fill="#fff"/></svg>@mesacamilla.parker</a></p>
 </div>
 </div>
 </section>
@@ -265,11 +272,11 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 <div class="txt">
 <h2 class="bw h2" style="color:#D64F47">25 AÑOS DE<br>LOS OTROS</h2>
 <div class="facts"><span class="fact">2001</span><span class="fact">ALEJANDRO AMENÁBAR</span><span class="fact">NICOLE KIDMAN</span><span class="fact">8 GOYAS</span></div>
-<ul class="jokes">
-<li><span>Babuchas puestas, la ropa camilla echada y el brasero a toda candela.</span></li>
-<li><span>Si oyes voces, tranquila: <b class="t">somos nosotras.</b></span></li>
-<li><span>25 años después, seguimos sin encontrar el interruptor.</span></li>
-</ul>
+<div class="press">
+<blockquote class="q"><span class="st" role="img" aria-label="Cinco estrellas">★★★★★</span><p>«Nicole, guapa, por mucho que corras las cortinas, más correremos nosotras.»</p><cite>Diario El Brasero</cite></blockquote>
+<blockquote class="q"><span class="st" role="img" aria-label="Cinco estrellas">★★★★★</span><p>«Muertas os vais a quedar vosotras con tanto disparate.»</p><cite>La Gaceta de la Camilla</cite></blockquote>
+<blockquote class="q"><span class="st" role="img" aria-label="Cinco estrellas">★★★★★</span><p>«Si oyes voces, tranquila: somos nosotras.»</p><cite>Revista Babucha</cite></blockquote>
+</div>
 <p class="sh nic">Nicole, cariño, <span style="color:#D64F47">no te enfades</span> si hoy no te dejamos brillar del todo.</p>
 </div>
 <div class="poster"><img src="/assets/m/cartel.webp" alt="Cartel de Los Otros (2001)" loading="lazy"></div>
@@ -278,27 +285,19 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 
 <section class="sec">
 <div class="wrap">
-<h2 class="bw h2 h2l" style="color:#F3E7CC;text-align:center">COGE A TU AMIGA DEL BRAZO<br>Y VENTE A COMPARTIR<br>MESA DE CAMILLA<br>CON <span style="color:#4DA197;white-space:nowrap">330 PERSONAS</span></h2>
+<h2 class="bw h2 h2l" style="color:#F3E7CC;text-align:center">¿PERO QUÉ ES ESTO DE<br><span style="color:#4DA197">MESA CAMILLA PARKER</span>?</h2>
 <div class="team">
  <div class="person"><img src="/assets/m/alba.webp" alt="Alba Catalán" loading="lazy"><h3 class="bw" style="color:#D64F47">ALBA CATALÁN</h3><p>Creadora de contenido</p><a class="pill" href="https://www.instagram.com/alakranss/" target="_blank" rel="noopener" style="background:#D64F47">@alakranss</a></div>
  <div class="mid">
-  <p>Micro en mano, comentan la película en directo: a gritos, con la boca llena de palomitas y <b class="c">sin pedir perdón</b>.</p>
-  <p>Y tú no te quedas callada: <b class="t">también participas</b>.</p>
-  <p>Es ver una película <b class="c">con las amigas</b>, como en el sofá de casa, pero en pantalla grande y con toda la sala comentando a la vez.</p>
-  <p>Se sienta con nosotras un <b class="t">invitado sorpresa</b> que viene a darle más candela al brasero.</p>
-  <p class="sh nic" style="margin:26px auto 0">La mesa la ponemos <span style="color:#D64F47">nosotras.</span></p>
+  <p>Cariño, ¿estás lenta?, vamos a encontrarnos en el cine a ver los peliculones de siempre, pero en este caso <b class="c">Alba y Víctor</b> tendrán sus <b class="t">micros abiertos</b> para ir comentando todo lo que se les pase por la cabeza.</p>
+  <p>Será una <b class="c">mesa camilla gigante</b> donde todos podamos sentarnos y disfrutar de una disparatada velada.</p>
  </div>
  <div class="person"><img src="/assets/m/victor.webp" alt="Víctor Brenes" loading="lazy"><h3 class="bw" style="color:#4DA197">VÍCTOR BRENES</h3><p>Actor y creador de contenido · Gente Bastarda</p><a class="pill" href="https://www.instagram.com/gentebastarda/" target="_blank" rel="noopener" style="background:#4DA197">@gentebastarda</a></div>
-</div>
-<div class="cards">
- <div class="card"><span class="lab sh" style="background:#E8A23A">Cine en el cine</span>Pantalla grande, sonido de sala y palomitas. Como siempre, pero con comentarios.</div>
- <div class="card"><span class="lab sh" style="background:#4DA197">Humor sin filtros</span>Cada sesión es única: improvisación y lo que nadie se atreve a decir en voz alta.</div>
- <div class="card"><span class="lab sh" style="background:#D64F47">Sobremesa compartida</span>Aquí comentar no solo está permitido: está recomendado. Habla, ríete y contéstale a la pantalla.</div>
 </div>
 </div>
 </section>
 
-<footer class="fS"><div class="wrap"><img class="ftit" src="/assets/m/titulo.webp" alt="Mesa Camilla Parker" loading="lazy"><img class="fls" src="/assets/m/liveshow.webp" alt="Live Show" loading="lazy"><div class="fp" style="margin-top:26px"><a class="pill" href="https://www.instagram.com/mesacamilla.parker/" target="_blank" rel="noopener" style="background:#141414">@mesacamilla.parker</a></div><nav class="legal" aria-label="Información legal"><a href="/privacidad">Política de privacidad</a><span>·</span><a href="/cookies">Política de cookies</a><span>·</span><span>© 2026 Mesa Camilla Parker</span></nav></div></footer>
+<footer class="fS"><div class="wrap"><img class="ftit" src="/assets/m/titulo.webp" alt="Mesa Camilla Parker" loading="lazy"><img class="fls" src="/assets/m/liveshow.webp" alt="Live Show" loading="lazy"><div class="fp" style="margin-top:26px"><a class="pill" href="https://www.instagram.com/mesacamilla.parker/" target="_blank" rel="noopener" style="background:#141414"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igG2" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igG2)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.1" fill="#fff"/></svg>@mesacamilla.parker</a></div><nav class="legal" aria-label="Información legal"><a href="/privacidad">Política de privacidad</a><span>·</span><a href="/cookies">Política de cookies</a><span>·</span><span>© 2026 Mesa Camilla Parker</span></nav></div></footer>
 </div>
 <script>
 (function(){
@@ -309,6 +308,8 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
          else if(android){m.href='geo:0,0?q='+encodeURIComponent(q);m.removeAttribute('target');} }
   if(c && android){ c.removeAttribute('download'); c.target='_blank'; c.rel='noopener';
     c.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('MESA CAMILLA PARKER BOL (de palomitas): Los Otros')+'&dates=20261211T200000Z/20261211T223000Z&location='+encodeURIComponent('mk2 Cines Nervión Plaza, '+q)+'&details='+encodeURIComponent('Live Show con Alba y Víctor e invitado sorpresa. https://mesacamillaparker.com'); }
+  var nb=document.querySelector('.mcp-tix'), tx=document.getElementById('entradas');
+  if(nb && tx && 'IntersectionObserver' in window){ new IntersectionObserver(function(e){ nb.classList.toggle('off', e[0].isIntersecting); }).observe(tx); }
 })();
 </script>
 
