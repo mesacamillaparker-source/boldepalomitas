@@ -52,9 +52,11 @@
    "name": "Mesa Camilla Parker: Los Otros",
    "description": "Live show de cine comentado en directo: Alba Catalán y Víctor Brenes comentan Los Otros (Alejandro Amenábar, 2001) en pantalla grande, con un invitado sorpresa y el público participando.",
    "startDate": "2026-12-11T21:00:00+01:00",
-   "endDate": "2026-12-11T23:30:00+01:00",
+   "endDate": "2026-12-11T23:45:00+01:00",
+   "duration": "PT2H45M",
    "eventStatus": "https://schema.org/EventScheduled",
    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "inLanguage": "es",
    "location": {
     "@type": "Place",
     "name": "mk2 Cines Nervión Plaza",
@@ -63,13 +65,23 @@
      "streetAddress": "Calle Luis de Morales, s/n (Centro Comercial Nervión Plaza)",
      "addressLocality": "Sevilla",
      "postalCode": "41005",
-     "addressRegion": "Andalucía",
+     "addressRegion": "Sevilla",
      "addressCountry": "ES"
     }
    },
+   "maximumAttendeeCapacity": 335,
    "image": [
     "https://mesacamillaparker.com/og.jpg"
    ],
+   "workFeatured": {
+    "@type": "Movie",
+    "name": "Los Otros",
+    "dateCreated": "2001",
+    "director": {
+     "@type": "Person",
+     "name": "Alejandro Amenábar"
+    }
+   },
    "performer": [
     {
      "@type": "Person",
@@ -85,9 +97,31 @@
    "organizer": {
     "@id": "https://mesacamillaparker.com/#organizacion"
    },
-   "offers": {
-    "@type": "Offer",
-    "url": "https://www.mk2cines.es/es/eventos-shows-en-directo"
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Entrada general",
+     "price": "15.00",
+     "priceCurrency": "EUR",
+     "url": "https://www.mk2cines.es/es/eventos-shows-en-directo"
+    },
+    {
+     "@type": "Offer",
+     "name": "Entrada socios mk2",
+     "price": "13.00",
+     "priceCurrency": "EUR",
+     "url": "https://www.mk2cines.es/es/eventos-shows-en-directo",
+     "eligibleCustomerType": "Socios mk2"
+    }
+   ],
+   "superEvent": {
+    "@type": "EventSeries",
+    "@id": "https://mesacamillaparker.com/#serie",
+    "name": "Mesa Camilla Parker",
+    "description": "Show de cine comentado en directo: una película distinta cada mes en mk2 Nervión Plaza, Sevilla.",
+    "organizer": {
+     "@id": "https://mesacamillaparker.com/#organizacion"
+    }
    },
    "url": "https://mesacamillaparker.com/"
   }
@@ -307,10 +341,10 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 <h2 class="bw h2" style="color:#F3E7CC;max-width:980px;margin:0 auto">DOS MICRÓFONOS, UNA PELÍCULA Y MUY POCA VERGÜENZA</h2>
 <div class="mqs">
  <a class="mq" id="mq-film" href="https://www.filmaffinity.com/es/film370368.html" target="_blank" rel="noopener" aria-label="Información adicional: Los Otros en FilmAffinity"><span class="mql sh">la película</span><div class="mqi"><div class="mqv" style="color:#D64F47">LOS OTROS</div><div class="mqs2">ALEJANDRO AMENÁBAR · 2001</div><span class="go go-film">INFORMACIÓN ADICIONAL →</span></div></a>
- <a class="mq" id="mq-cal" href="/los-otros.ics" download="mesa-camilla-parker-los-otros.ics" aria-label="Añadir al calendario: viernes 11 de diciembre de 2026, de 21:00 a 23:30"><span class="mql sh">cuándo</span><div class="mqi"><div class="mqv dt" style="color:#4DA197">VIERNES 11 DIC</div><div class="mqs2">21:00 H</div><span class="go">AÑADIR AL CALENDARIO →</span></div></a>
+ <a class="mq" id="mq-cal" href="/los-otros.ics" download="mesa-camilla-parker-los-otros.ics" aria-label="Añadir al calendario: viernes 11 de diciembre de 2026, de 21:00 a 23:45"><span class="mql sh">cuándo</span><div class="mqi"><div class="mqv dt" style="color:#4DA197">VIERNES 11 DIC</div><div class="mqs2">21:00 H</div><span class="go">AÑADIR AL CALENDARIO →</span></div></a>
  <a class="mq" id="mq-map" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+Comercial+Nervi%C3%B3n+Plaza%2C+Calle+Luis+de+Morales%2C+s%2Fn%2C+41005+Sevilla" target="_blank" rel="noopener" aria-label="Cómo llegar: Centro Comercial Nervión Plaza, Calle Luis de Morales s/n, Sevilla"><span class="mql sh">dónde</span><div class="mqi"><div class="mqv" style="color:#D64F47;font-size:clamp(26px,3vw,36px)">MK2 CINES<br>NERVIÓN PLAZA</div><div class="mqs2">SEVILLA</div><span class="go">CÓMO LLEGAR →</span></div></a>
 </div>
-<div class="pills"><span class="pill" style="background:#D64F47">330 butacas</span><span class="pill" style="background:#4DA197">unas 2 h 30 min de show</span><span class="pill" style="background:#141414">invitado sorpresa</span></div>
+<div class="pills"><span class="pill" style="background:#D64F47">335 butacas</span><span class="pill" style="background:#4DA197">2 h 45 min de show</span><span class="pill" style="background:#141414">invitado sorpresa</span></div>
 <div class="tix" id="entradas">
  <span class="tixb" role="button" aria-disabled="true"><span class="bb">COMPRAR ENTRADAS</span><em>Muy pronto</em></span>
  <div class="news">
@@ -361,7 +395,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
   if(m){ if(ios){m.href='https://maps.apple.com/?q='+encodeURIComponent('Centro Comercial Nervión Plaza')+'&address='+encodeURIComponent('Calle Luis de Morales, s/n, 41005 Sevilla');m.removeAttribute('target');}
          else if(android){m.href='geo:0,0?q='+encodeURIComponent(q);m.removeAttribute('target');} }
   if(c && android){ c.removeAttribute('download'); c.target='_blank'; c.rel='noopener';
-    c.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('MESA CAMILLA PARKER BOL (de palomitas): Los Otros')+'&dates=20261211T200000Z/20261211T223000Z&location='+encodeURIComponent('mk2 Cines Nervión Plaza, '+q)+'&details='+encodeURIComponent('Live Show con Alba y Víctor e invitado sorpresa. https://mesacamillaparker.com'); }
+    c.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('MESA CAMILLA PARKER BOL (de palomitas): Los Otros')+'&dates=20261211T200000Z/20261211T224500Z&location='+encodeURIComponent('mk2 Cines Nervión Plaza, '+q)+'&details='+encodeURIComponent('Live Show con Alba y Víctor e invitado sorpresa. https://mesacamillaparker.com'); }
   var nb=document.querySelector('.mcp-tix'), tx=document.getElementById('entradas');
   if(nb && tx && 'IntersectionObserver' in window){ new IntersectionObserver(function(e){ nb.classList.toggle('off', e[0].isIntersecting); }).observe(tx); }
 })();
