@@ -130,20 +130,13 @@
 </script>
 <link rel="preload" as="image" href="/assets/m/titulo.webp" imagesrcset="/assets/m/titulo-700.webp 700w, /assets/m/titulo.webp 1300w" imagesizes="(max-width:700px) 94vw, 660px" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff" href="/assets/m/shrikhand.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/m/312d40a0.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/m/8f2eafc2.woff2" crossorigin>
 </head>
 <body>
 <x-dc>
 <helmet>
-<style>/* latin-ext */
-@font-face {
-  font-family: 'Bebas Neue';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXoo9WdhyyTh89ZNpQ.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
+<style>/* latin */
 @font-face {
   font-family: 'Bebas Neue';
   font-style: normal;
@@ -151,15 +144,6 @@
   font-display: swap;
   src: url("/assets/m/312d40a0.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
 @font-face {
@@ -172,6 +156,7 @@
 }
 </style>
 <style>
+@font-face{font-family:'Bebas Fallback';src:local('Arial'),local('Liberation Sans'),local('Roboto'),local('Helvetica');size-adjust:58%;ascent-override:155%;descent-override:52%;line-gap-override:0%}
 @font-face{font-family:'Shrikhand';src:url("/assets/m/shrikhand.woff") format("woff");font-display:swap}
 @font-face{font-family:'Bowlby One';src:url("/assets/m/bowlby.woff") format("woff");font-display:swap}
 html{scroll-behavior:smooth} body{margin:0;background:#070807}
@@ -184,8 +169,8 @@ html{scroll-behavior:smooth} body{margin:0;background:#070807}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .sh{font-family:'Shrikhand',Georgia,serif;font-weight:400;-webkit-text-stroke:3px #050505;paint-order:stroke fill;text-shadow:4px 4px 0 #050505}
 .bw{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;-webkit-text-stroke:4px #050505;paint-order:stroke fill;text-shadow:5px 5px 0 #050505;line-height:1.02;margin:0}
-.bb{font-family:'Bebas Neue',Impact,'Arial Narrow',sans-serif;font-weight:400;letter-spacing:.06em}
-.kick{display:flex;align-items:center;gap:14px;font-family:'Bebas Neue',Impact,sans-serif;font-size:24px;letter-spacing:.18em;margin:0 0 18px}
+.bb{font-family:'Bebas Neue','Bebas Fallback',Impact,'Arial Narrow',sans-serif;font-weight:400;letter-spacing:.06em}
+.kick{display:flex;align-items:center;gap:14px;font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:24px;letter-spacing:.18em;margin:0 0 18px}
 .kick b{font-family:'Shrikhand',serif;font-weight:400;font-size:34px;letter-spacing:0;color:#4DA197;-webkit-text-stroke:3px #050505;paint-order:stroke fill;text-shadow:3px 3px 0 #050505}
 .h2{font-size:clamp(38px,6.4vw,76px)} .h2l{font-size:clamp(30px,4.6vw,58px);max-width:1000px;margin:0 auto}
 .lead{font-size:clamp(18px,2.1vw,22px);line-height:1.6;max-width:760px;margin:0 0 18px}
@@ -235,10 +220,10 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 .poster{flex:0 1 380px;margin:0 auto;background:#F3E7CC;padding:12px;border-radius:6px;box-shadow:10px 10px 0 #050505;transform:rotate(2.5deg)}
 .poster img{display:block;width:100%;height:auto}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
-.fact{font-family:'Bebas Neue',Impact,sans-serif;font-size:24px;letter-spacing:.08em;color:#050505;background:#F3E7CC;padding:5px 14px 2px;border-radius:8px;box-shadow:4px 4px 0 #050505}
+.fact{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:24px;letter-spacing:.08em;color:#050505;background:#F3E7CC;padding:5px 14px 2px;border-radius:8px;box-shadow:4px 4px 0 #050505}
 .nic{font-size:clamp(26px,3vw,36px);line-height:1.15;color:#F3E7CC;margin:30px 0 0;max-width:620px;transform:rotate(-1.5deg)}
 .press{display:grid;gap:18px} .q{margin:0;background:#F3E7CC;color:#141414;border:4px solid #050505;border-radius:16px;padding:16px 22px 14px;box-shadow:6px 6px 0 #050505;text-align:center} .q:nth-child(1){transform:rotate(-1deg)} .q:nth-child(2){transform:rotate(.8deg)} .q:nth-child(3){transform:rotate(-.6deg)}
-.q .st{display:block;color:#D64F47;font-size:22px;letter-spacing:.18em;line-height:1} .q p{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(24px,2.6vw,30px);letter-spacing:.03em;line-height:1.08;margin:8px 0 6px;text-transform:uppercase} .q cite{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:15px;letter-spacing:.06em;color:#4DA197}
+.q .st{display:block;color:#D64F47;font-size:22px;letter-spacing:.18em;line-height:1} .q p{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:clamp(24px,2.6vw,30px);letter-spacing:.03em;line-height:1.08;margin:8px 0 6px;text-transform:uppercase} .q cite{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:15px;letter-spacing:.06em;color:#4DA197}
 .jokes{list-style:none;margin:0;padding:0}
 .jokes li{display:flex;gap:14px;font-size:clamp(18px,2vw,21px);line-height:1.5;margin-bottom:14px}
 .jokes li:before{content:"✦";color:#4DA197;flex:none}
@@ -253,7 +238,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 .person img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain}
 .person h3{font-size:clamp(30px,3.4vw,40px);margin:14px 0 6px}
 .person p{margin:0 0 14px;font-size:16px;opacity:.9}
-.mid{flex:1 1 360px;max-width:440px;align-self:center;text-align:center;font-size:clamp(17px,1.9vw,20px);line-height:1.6} .mid p{margin:0 0 16px} .mid .emph{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(28px,3vw,36px);letter-spacing:.04em;line-height:1.1;color:#F3E7CC;margin:4px 0 20px;text-shadow:3px 3px 0 #050505} .mid b{font-weight:700}
+.mid{flex:1 1 360px;max-width:440px;align-self:center;text-align:center;font-size:clamp(17px,1.9vw,20px);line-height:1.6} .mid p{margin:0 0 16px} .mid .emph{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:clamp(28px,3vw,36px);letter-spacing:.04em;line-height:1.1;color:#F3E7CC;margin:4px 0 20px;text-shadow:3px 3px 0 #050505} .mid b{font-weight:700}
 @media (max-width:900px){.team{display:grid;grid-template-columns:1fr 1fr;gap:20px} .team .mid{grid-column:1/-1;grid-row:1;max-width:none} .person h3{font-size:24px} .person p{font-size:13px}}
 .mesa{flex:1 1 300px;max-width:380px;align-self:center;background:#F3E7CC;color:#141414;border:4px solid #050505;border-radius:22px;padding:30px 28px;box-shadow:10px 10px 0 #050505;transform:rotate(-1.5deg);text-align:center}
 .mesa .sh{font-size:clamp(30px,3.4vw,38px);color:#D64F47;line-height:1.05;margin:0 0 14px}
@@ -277,7 +262,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 .tr{flex:1 1 260px;padding:30px 36px;border-left:4px dashed #050505}
 
 .foot{display:flex;flex-wrap:wrap;gap:28px 40px;justify-content:space-between;align-items:flex-start}
-.foot h4{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.16em;margin:0 0 10px;color:#B8EEED}
+.foot h4{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.16em;margin:0 0 10px;color:#B8EEED}
 .foot a{color:#F3E7CC} .foot p{margin:0 0 6px;font-size:16px}
 .sec{padding:84px 0}
 

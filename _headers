@@ -1,3 +1,18 @@
 /los-otros.ics
   Content-Type: text/calendar; charset=utf-8
   Content-Disposition: attachment; filename="mesa-camilla-parker-los-otros.ics"
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/favicon.ico
+  Cache-Control: public, max-age=604800
+
+/favicon-48.png
+  Cache-Control: public, max-age=604800
+
+/favicon-192.png
+  Cache-Control: public, max-age=604800
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
