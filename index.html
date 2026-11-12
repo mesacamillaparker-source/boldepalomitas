@@ -103,15 +103,17 @@
      "name": "Entrada general",
      "price": "15.00",
      "priceCurrency": "EUR",
-     "url": "https://www.mk2cines.es/es/eventos-shows-en-directo"
+     "url": "https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios",
+     "availability": "https://schema.org/InStock"
     },
     {
      "@type": "Offer",
      "name": "Entrada socios mk2",
      "price": "13.00",
      "priceCurrency": "EUR",
-     "url": "https://www.mk2cines.es/es/eventos-shows-en-directo",
-     "eligibleCustomerType": "Socios mk2"
+     "url": "https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios",
+     "eligibleCustomerType": "Socios mk2",
+     "availability": "https://schema.org/InStock"
     }
    ],
    "superEvent": {
@@ -204,7 +206,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 .go{display:inline-block;margin-top:12px;font-weight:800;font-size:12px;letter-spacing:.14em;color:#F3E7CC;background:#141414;border-radius:99px;padding:6px 12px 5px}
 .pills{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:46px}
 .tix{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:56px;text-align:center;scroll-margin-top:120px}
-.tixb{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 18px;background:#4DA197;color:#050505;border:5px solid #050505;border-radius:20px;padding:22px 44px 18px;box-shadow:10px 10px 0 #050505;cursor:not-allowed;transform:rotate(-1deg)}
+.tixb{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 18px;background:#4DA197;color:#050505;border:5px solid #050505;border-radius:20px;padding:22px 44px 18px;box-shadow:10px 10px 0 #050505;cursor:pointer;text-decoration:none;transform:rotate(-1deg)}
 .tixb .bb{font-size:clamp(40px,6vw,68px);line-height:1}
 .tixb em{font-size:14px!important}
 .news{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:6px} .news p{margin:0;font-size:clamp(15px,1.8vw,17px)}
@@ -282,8 +284,8 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
  a.pill:nth-of-type(even):hover{transform:translateY(-4px) rotate(4deg)}
  a.pill:active{transform:translate(4px,4px);box-shadow:0 0 0 #050505}
  .igbtn{transition:transform .2s cubic-bezier(.3,1.8,.5,1),box-shadow .2s} .igbtn:hover{transform:translateY(-4px) rotate(-3deg);box-shadow:7px 7px 0 #050505} .igbtn:active{transform:translate(4px,4px);box-shadow:0 0 0 #050505}
- /* comprar entradas (aún desactivado): dice que no con la cabeza */
- .tixb:hover{animation:noNo .5s ease} .tixb:hover em{animation:parpadeo .5s steps(2) 3}
+ /* comprar entradas: late al pasar por encima */
+ .tixb{transition:box-shadow .2s} .tixb:hover{animation:latido .7s ease-in-out infinite;box-shadow:13px 13px 0 #050505} .tixb:active{animation:none;transform:translate(6px,6px);box-shadow:2px 2px 0 #050505} .tixb:hover em{animation:parpadeo .5s steps(2) 3}
  @keyframes noNo{0%,100%{transform:none}20%{transform:translateX(-7px) rotate(-2deg)}40%{transform:translateX(6px) rotate(2deg)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
  @keyframes parpadeo{50%{background:#D64F47;color:#F3E7CC}}
  /* marquesinas: las bombillas se encienden en cadena */
@@ -305,7 +307,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 <div class="m" data-canvas-width="1360" data-canvas-height="3400" data-document-role="page" data-label="Landing">
 <div class="bg" aria-hidden="true"></div>
 <nav class="mcp-tix" aria-label="Accesos rápidos">
-<a href="https://www.mk2cines.es/es/eventos-shows-en-directo" target="_blank" rel="noopener" class="bb" aria-label="Comprar entradas para el viernes 11 de diciembre en mk2 Cines (se abre en otra pestaña)">Entradas · Viernes 11 dic</a>
+<a href="https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios" target="_blank" rel="noopener" class="bb" aria-label="Comprar entradas para el viernes 11 de diciembre en mk2 Cines (se abre en otra pestaña)">Entradas · Viernes 11 dic</a>
 </nav>
 
 <header class="hero">
@@ -331,7 +333,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 </div>
 <div class="pills"><span class="pill" style="background:#D64F47">335 butacas</span><span class="pill" style="background:#4DA197">2 h 45 min de show</span><span class="pill" style="background:#141414">invitado sorpresa</span></div>
 <div class="tix" id="entradas">
- <span class="tixb" role="button" aria-disabled="true"><span class="bb">COMPRAR ENTRADAS</span><em>Muy pronto</em></span>
+ <a class="tixb" href="https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios" target="_blank" rel="noopener" aria-label="Comprar entradas en mk2 Nervión Plaza (se abre en otra pestaña)"><span class="bb">COMPRAR ENTRADAS</span><em>Ya a la venta</em></a>
  <div class="news">
   <p>No te pierdas todas las novedades en</p>
   <a class="igbtn" href="https://www.instagram.com/mesacamilla.parker/" target="_blank" rel="noopener" aria-label="Instagram de Mesa Camilla Parker: @mesacamilla.parker"><svg class="igw" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.4" fill="#fff"/></svg><span class="igh">@mesacamilla.parker</span></a>
