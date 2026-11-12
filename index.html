@@ -217,18 +217,16 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 .m footer{padding-bottom:110px!important}
 .tixb em{font-style:normal;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:#050505;color:#B8EEED;border-radius:99px;padding:5px 10px}
 /* película */
-.film{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
-.film .txt{flex:1 1 420px}
-.poster{flex:0 1 380px;margin:0 auto;background:#F3E7CC;padding:12px;border-radius:6px;box-shadow:10px 10px 0 #050505;transform:rotate(2.5deg)}
+.film{display:grid;grid-template-columns:1fr 290px;grid-template-rows:auto 1fr;column-gap:56px;align-items:center;max-width:980px}
+.film .txt{grid-column:1;grid-row:1;align-self:end}
+.film .nic{grid-column:1;grid-row:2;align-self:start}
+.film .poster{grid-column:2;grid-row:1/3}
+.sec-film{padding-top:56px!important;padding-bottom:56px!important}
+.poster{width:100%;margin:0;background:#F3E7CC;padding:12px;border-radius:6px;box-shadow:10px 10px 0 #050505;transform:rotate(2.5deg)}
 .poster img{display:block;width:100%;height:auto}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
 .fact{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:24px;letter-spacing:.08em;color:#050505;background:#F3E7CC;padding:5px 14px 2px;border-radius:8px;box-shadow:4px 4px 0 #050505}
-.nic{font-size:clamp(26px,3vw,36px);line-height:1.15;color:#F3E7CC;margin:30px 0 0;max-width:620px;transform:rotate(-1.5deg)}
-.press{display:grid;gap:18px} .q{margin:0;background:#F3E7CC;color:#141414;border:4px solid #050505;border-radius:16px;padding:16px 22px 14px;box-shadow:6px 6px 0 #050505;text-align:center} .q:nth-child(1){transform:rotate(-1deg)} .q:nth-child(2){transform:rotate(.8deg)} .q:nth-child(3){transform:rotate(-.6deg)}
-.q .st{display:block;color:#D64F47;font-size:22px;letter-spacing:.18em;line-height:1} .q p{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:clamp(24px,2.6vw,30px);letter-spacing:.03em;line-height:1.08;margin:8px 0 6px;text-transform:uppercase} .q cite{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:15px;letter-spacing:.06em;color:#4DA197}
-.jokes{list-style:none;margin:0;padding:0}
-.jokes li{display:flex;gap:14px;font-size:clamp(18px,2vw,21px);line-height:1.5;margin-bottom:14px}
-.jokes li:before{content:"✦";color:#4DA197;flex:none}
+.nic{font-size:clamp(30px,3.4vw,42px);line-height:1.12;color:#F3E7CC;margin:0;max-width:560px;transform:rotate(-1.5deg)}
 /* tarjetas */
 .cards{display:flex;flex-wrap:wrap;gap:44px 26px;margin-top:64px}
 .card{flex:1 1 280px;position:relative;background:#F3E7CC;color:#141414;border:4px solid #050505;border-radius:22px;padding:56px 26px 28px;box-shadow:9px 9px 0 #050505;font-size:19px;line-height:1.5;font-weight:500}
@@ -301,7 +299,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
  @keyframes risa{0%,100%{transform:none}30%{transform:translateY(-10px) rotate(-2deg)}60%{transform:translateY(-3px) rotate(1.5deg)}}
 }
 
-@media (max-width:640px){.pop{display:none} .mqv.dt{white-space:nowrap;font-size:30px} .with{gap:8px 8px} .with .pill{font-size:15px;padding:6px 13px 8px;border-width:2.5px} .with .sh{font-size:22px} .card .lab{font-size:22px} .sec{padding:60px 0} .bw,.sh{-webkit-text-stroke-width:2.5px} .hero{padding-top:70px}}
+@media (max-width:640px){.film{grid-template-columns:1fr 40%;grid-template-rows:auto auto;column-gap:18px;row-gap:6px} .film .txt{grid-column:1/-1;grid-row:1} .film .nic{grid-row:2;align-self:center;font-size:24px!important;-webkit-text-stroke-width:2px} .film .poster{grid-column:2;grid-row:2;padding:7px;box-shadow:6px 6px 0 #050505} .film .facts{margin:16px 0 18px} .sec-film{padding-top:44px!important;padding-bottom:48px!important} .pop{display:none} .mqv.dt{white-space:nowrap;font-size:30px} .with{gap:8px 8px} .with .pill{font-size:15px;padding:6px 13px 8px;border-width:2.5px} .with .sh{font-size:22px} .card .lab{font-size:22px} .sec{padding:60px 0} .bw,.sh{-webkit-text-stroke-width:2.5px} .hero{padding-top:70px}}
 </style>
 </helmet>
 <div class="m" data-canvas-width="1360" data-canvas-height="3400" data-document-role="page" data-label="Landing">
@@ -342,18 +340,14 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 </div>
 </section>
 
-<section class="sec">
+<section class="sec sec-film">
 <div class="wrap film">
 <div class="txt">
 <h2 class="bw h2" style="color:#D64F47">25 AÑOS DE<br>LOS OTROS</h2>
 <div class="facts"><span class="fact">2001</span><span class="fact">ALEJANDRO AMENÁBAR</span><span class="fact">NICOLE KIDMAN</span><span class="fact">8 GOYAS</span></div>
-<div class="press">
-<blockquote class="q"><span class="st" role="img" aria-label="Cinco estrellas">★★★★★</span><p>«Nicole, guapa, por mucho que corras las cortinas, más correremos nosotras.»</p><cite>Diario El Brasero</cite></blockquote>
-<blockquote class="q"><span class="st" role="img" aria-label="Cinco estrellas">★★★★★</span><p>«Muertas os vais a quedar vosotras con tanto disparate.»</p><cite>La Gaceta de la Camilla</cite></blockquote>
-<blockquote class="q"><span class="st" role="img" aria-label="Cinco estrellas">★★★★★</span><p>«Si oyes voces, tranquila: somos nosotras.»</p><cite>Revista Babucha</cite></blockquote>
+
 </div>
 <p class="sh nic">Nicole, cariño, <span style="color:#D64F47">no te enfades</span> si hoy no te dejamos brillar del todo.</p>
-</div>
 <div class="poster"><img width="700" height="1000" src="/assets/m/cartel.webp" alt="Cartel de Los Otros (2001)" loading="lazy"></div>
 </div>
 </section>
