@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:los-otros-20261211@mesacamillaparker.com
-DTSTAMP:20261109T172500Z
-SEQUENCE:1
+DTSTAMP:20261114T121500Z
+SEQUENCE:2
 DTSTART:20261211T200000Z
 DTEND:20261211T224500Z
 SUMMARY:MESA CAMILLA PARKER BOL (de palomitas): Los Otros
 LOCATION:mk2 Cines Nervión Plaza\, Centro Comercial Nervión Plaza\, Calle Luis de Morales\, s/n\, 41005 Sevilla
-DESCRIPTION:Live Show con Alba y Víctor e invitado sorpresa. https://mesacamillaparker.com
+DESCRIPTION:Live Show con Alba y Víctor. https://mesacamillaparker.com
 URL:https://mesacamillaparker.com/
 END:VEVENT
 END:VCALENDAR
