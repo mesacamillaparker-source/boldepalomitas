@@ -125,7 +125,7 @@
      "price": "15.00",
      "priceCurrency": "EUR",
      "url": "https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios",
-     "availability": "https://schema.org/InStock",
+     "availability": "https://schema.org/SoldOut",
      "validFrom": "2026-11-12T00:00:00+01:00",
      "validThrough": "2026-12-11T20:50:00+01:00"
     },
@@ -136,7 +136,7 @@
      "priceCurrency": "EUR",
      "url": "https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios",
      "eligibleCustomerType": "Socios mk2",
-     "availability": "https://schema.org/InStock",
+     "availability": "https://schema.org/SoldOut",
      "validFrom": "2026-11-12T00:00:00+01:00",
      "validThrough": "2026-12-11T20:50:00+01:00"
     }
@@ -308,6 +308,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
  a.pill:active{transform:translate(4px,4px);box-shadow:0 0 0 #050505}
  .igbtn{transition:transform .2s cubic-bezier(.3,1.8,.5,1),box-shadow .2s} .igbtn:hover{transform:translateY(-4px) rotate(-3deg);box-shadow:7px 7px 0 #050505} .igbtn:active{transform:translate(4px,4px);box-shadow:0 0 0 #050505}
  /* comprar entradas: late al pasar por encima */
+ .tixb.sold,.mcp-tix a.sold{cursor:default!important;animation:none!important} .tixb.sold{background:#D64F47;color:#F3E7CC;transform:rotate(-2deg)} .tixb.sold:hover,.tixb.sold:active{box-shadow:10px 10px 0 #050505!important;transform:rotate(-2deg)!important} .tixb.sold:hover em{animation:none!important} .mcp-tix a.sold:hover{background:#D64F47!important;color:#F3E7CC!important}
  .tixb{transition:box-shadow .2s} .tixb:hover{animation:latido .7s ease-in-out infinite;box-shadow:13px 13px 0 #050505} .tixb:active{animation:none;transform:translate(6px,6px);box-shadow:2px 2px 0 #050505} .tixb:hover em{animation:parpadeo .5s steps(2) 3}
  @keyframes noNo{0%,100%{transform:none}20%{transform:translateX(-7px) rotate(-2deg)}40%{transform:translateX(6px) rotate(2deg)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
  @keyframes parpadeo{50%{background:#2FBF5B;color:#050505}}
@@ -330,7 +331,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 <div class="m" data-canvas-width="1360" data-canvas-height="3400" data-document-role="page" data-label="Landing">
 <div class="bg" aria-hidden="true"></div>
 <nav class="mcp-tix" aria-label="Accesos rápidos">
-<a href="https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios" target="_blank" rel="noopener" class="bb" aria-label="Comprar entradas para el viernes 11 de diciembre en mk2 Cines (se abre en otra pestaña)">Entradas · Viernes 11 dic</a>
+<a class="bb sold" role="status" aria-label="Entradas agotadas para el viernes 11 de diciembre">Entradas agotadas</a>
 </nav>
 
 <header class="hero">
@@ -356,7 +357,7 @@ a.mq{display:block;text-decoration:none;color:inherit;cursor:pointer} #mq-film:h
 </div>
 <div class="pills"><span class="pill" style="background:#D64F47">335 butacas</span><span class="pill" style="background:#4DA197">2 h 45 min de show</span></div>
 <div class="tix" id="entradas">
- <a class="tixb" href="https://www.mk2cines.es/es/nervion-plaza-sevilla/los-otros#horarios" target="_blank" rel="noopener" aria-label="Comprar entradas en mk2 Nervión Plaza (se abre en otra pestaña)"><span class="bb">COMPRAR ENTRADAS</span><em>Ya a la venta</em></a>
+ <a class="tixb sold" role="status" aria-label="Entradas agotadas"><span class="bb">ENTRADAS AGOTADAS</span><em>Viernes 11 dic</em></a>
  <div class="news">
   <p>No te pierdas todas las novedades en</p>
   <a class="igbtn" href="https://www.instagram.com/mesacamilla.parker/" target="_blank" rel="noopener" aria-label="Instagram de Mesa Camilla Parker: @mesacamilla.parker"><svg class="igw" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.4" fill="#fff"/></svg><span class="igh">@mesacamilla.parker</span></a>
